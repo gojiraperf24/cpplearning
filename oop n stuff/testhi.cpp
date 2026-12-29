@@ -76,7 +76,7 @@ Thunk Thunk::operator+(const Thunk& rhs) const{
 Thunk::~Thunk(){delete [] hi;} // cstyle string - array
 
 
-void Thunk::display() const{for(int i{}; i <strlen(hi);++i){cout <<*(hi+i); cout;};cout << endl;}
+void Thunk::display() const{for(int i{}; i <strlen(hi);++i){cout <<*(hi+i);};cout << endl;}
 void Thunk::get_length() const{cout << "Length: " << strlen(hi) << endl;}
 
 // //global funcs;
